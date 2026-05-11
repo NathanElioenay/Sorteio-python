@@ -77,3 +77,16 @@ Este projeto utiliza diversos conceitos fundamentais da programação:
 .Tratamento de exceções com try/except
 .Organização lógica do código
 
+👨‍💻 Autor
+
+Desenvolvido por Nathan Elioenay
+
+GitHub:
+https://github.com/NathanElioenay
+
+
+⭐ Considerações
+
+Este é um projeto simples, mas importante para fortalecer a base em programação Python e lógica computacional.
+
+Se gostou do projeto, deixe uma ⭐ no repositório.
